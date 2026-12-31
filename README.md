@@ -2,7 +2,7 @@
 
 A lightweight collaborative document editor inspired by Google Docs, built for the **Ajaia LLC — AI-Native Full Stack Developer Assignment**.
 
-> **Live Demo URL:** _Add your deployed Vercel URL here before submitting_
+> **Live Demo URL:** https://ajaia-docs-vrushab.vercel.app/login
 
 ## Features
 

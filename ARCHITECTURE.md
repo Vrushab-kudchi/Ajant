@@ -1,5 +1,7 @@
 # Architecture Note — Ajaia Docs
 
+> **Live Demo URL:** https://ajaia-docs-vrushab.vercel.app/login
+
 ## 1. Product Priorities
 
 Within a 4–6 hour timebox, I optimized for **one coherent, trustworthy vertical slice** across all five core pillars rather than shallow versions of extra Google Docs features:

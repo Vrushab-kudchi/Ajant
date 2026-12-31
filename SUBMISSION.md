@@ -5,7 +5,7 @@
 
 ## Quick Links
 
-- **Live Deployment URL:** _`<PASTE_VERCEL_URL_HERE>`_
+- **Live Deployment URL:** https://ajaia-docs-vrushab.vercel.app/login
 - **Walkthrough Video URL:** See [`WALKTHROUGH_URL.txt`](./WALKTHROUGH_URL.txt)
 - **Local Setup Instructions:** See [`README.md`](./README.md)
 
